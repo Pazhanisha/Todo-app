@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="todo-container">
+        <header>
+            <h1>Task Manager</h1>
+            <p id="todays-date"></p>
+        </header>
+
+        <form id="todo-form">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" required>
+                <button type="submit" id="add-btn" title="Add Task">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </form>
+
+        <div class="controls">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            <button id="clear-completed-btn" class="clear-btn" title="Clear all completed tasks">
+                <i class="fas fa-trash-sweep"></i> Clear Completed
+            </button>
+        </div>
+
+        <ul id="todo-list">
+            </ul>
+        
+        <div id="empty-state" class="empty-state hidden">
+            <i class="far fa-clipboard fa-3x"></i>
+            <p>No tasks found here!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
